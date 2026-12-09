@@ -1,0 +1,5 @@
+polars>=1.30
+numpy
+torch
+lightgbm
+matplotlib>=3.9
